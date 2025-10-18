@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Phạm Công Tiến — Giới thiệu bản thân</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: linear-gradient(135deg, #f6f8ff 0%, #eef9f3 100%);
+      --card: #ffffff;
+      --accent: #5b9bf3;
+      --accent-2: #6dd3a6;
+      --muted: #6b7280;
+      --glass: rgba(255,255,255,0.7);
+      --shadow: 0 8px 30px rgba(23,43,77,0.08);
+      --radius: 14px;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:var(--bg);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+      color:#0f1724;
+    }
+
+    .container{
+      width:100%;
+      max-width:980px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(250,250,252,0.85));
+      border-radius:20px;
+      box-shadow: var(--shadow);
+      padding:28px;
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:24px;
+    }
+
+    .profile-card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(250,251,255,0.8));
+      border-radius: var(--radius);
+      padding:22px;
+      box-shadow: 0 6px 20px rgba(18,40,80,0.06);
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+      align-items:center;
+      text-align:center;
+    }
+
+    .avatar{
+      width:128px;
+      height:128px;
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color:white;
+      font-weight:700;
+      font-size:36px;
+      box-shadow: 0 6px 20px rgba(91,155,243,0.18);
+    }
+
+    .name{ font-size:20px;font-weight:700; }
+    .meta{ font-size:13px;color:var(--muted); }
+
+    .contact a, .btn{
+      text-decoration:none;
+      font-weight:600;
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      padding:8px 12px;
+      border-radius:10px;
+      background: rgba(91,155,243,0.06);
+      color:var(--accent);
+      border:1px solid rgba(91,155,243,0.06);
+    }
+
+    .btn{
+      color:white;
+      background: linear-gradient(90deg, var(--accent), #3fa2f0);
+      border:none;
+      margin-top:6px;
+    }
+
+    .btn.alt{
+      background: linear-gradient(90deg, #6dd3a6, #3fc89b);
+    }
+
+    .info{
+      background:white;
+      padding:22px;
+      border-radius: var(--radius);
+      box-shadow: 0 8px 30px rgba(16,24,40,0.04);
+    }
+
+    .section-title{
+      font-weight:700;
+      margin-bottom:8px;
+    }
+
+    .hobbies span{
+      display:inline-block;
+      background:#eef9f3;
+      padding:6px 12px;
+      border-radius:8px;
+      font-size:13px;
+      margin-right:6px;
+    }
+
+    @media (max-width:880px){
+      .container { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <!-- Thông tin bên trái -->
+    <aside class="profile-card">
+      <div class="avatar">PCT</div>
+      <div class="name">Phạm Công Tiến</div>
+      <div class="meta">Sinh ngày: 13/12/2008</div>
+      <div class="meta">Giới tính: Nam</div>
+      <div class="meta">Địa chỉ: Long Thành, Đồng Nai</div>
+
+      <div class="contact">
+        <a href="tel:0931287349">📞 0931287349</a>
+        <a href="mailto:ptien4707@gmail.com">✉ Email</a>
+      </div>
+
+      <a class="btn" href="https://www.facebook.com/share/17K1vA72JT/?mibextid=wwXIfr" target="_blank">🌐 Facebook Tiến</a>
+      <a class="btn alt" href="https://www.facebook.com/share/19vYUPH85d/?mibextid=wwXIfr" target="_blank">👥 Facebook Ngọc</a>
+    </aside>
+
+    <!-- Thông tin bên phải -->
+    <section class="info">
+      <div class="section-title">🎯 Sở thích</div>
+      <div class="hobbies">
+        <span>🎮 Chơi game</span>
+        <span>🍳 Nấu ăn</span>
+        <span>🎧 Nghe nhạc</span>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
